@@ -1,0 +1,48 @@
+
+* {
+
+background-color: beige;
+
+
+}
+
+
+
+
+
+.cor_texto {
+    color: cornflowerblue;
+    text-align: center;
+}
+
+.tamanho_fonte {
+
+    font-size: 22px;
+}
+
+.cor_paragrafo {
+
+    color: crimson;
+    font-size: 20px;
+}
+
+
+#titulo {
+
+    color: brown;
+
+}
+
+
+main p {
+
+    background-color: burlywood;
+
+}
+
+
+h1, h2 {
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
